@@ -1,11 +1,10 @@
 # Привет, я Сергей 👋
 
-**Backend Developer (Python) | DevOps Enthusiast**
+**Full-Stack Developer**
 ## 💡 Обо мне
-- 🌱 Изучаю: Python, DevOps (Docker, Kubernetes), C++
+- Python, JS, DevOps
 
 [![Email](https://img.shields.io/badge/Email-89090168690@mail.ru-D14836?style=flat&logo=gmail&logoColor=white)](mailto:89090168690@mail.ru)
-[![Codewars](https://img.shields.io/badge/Codewars-BotalovSerg-B1361E?style=flat&logo=codewars&logoColor=white)](https://www.codewars.com/users/BotalovSerg)
 
 ---
 
@@ -28,19 +27,3 @@
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=BotalovSerg&theme=github-dark)
 
----
-
-## 🏆 Codewars
-
-![Codewars Badges](https://www.codewars.com/users/BotalovSerg/badges/small)
-
----
-
-## 🔥 Последние проекты
-
-- [Проект 1](https://github.com/BotalovSerg/blog-investment) - Блог об инвестициях – это веб-ресурс, который предоставляет пользователям актуальную информацию о финансовых рынках, ценных бумагах и инвестиционных стратегиях.
-- [Проект 2](https://github.com/BotalovSerg/telegram-bot-notes) - Telegram bot
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=BotalovSerg&label=Profile+Views&color=blueviolet)
